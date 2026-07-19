@@ -17,7 +17,7 @@ export default function UrlShortener() {
     setError("");
     setLoading(true);
 
-    const API_BASE = "http://localhost:5000";
+    const API_BASE = "https://url-shortener-production-b741.up.railway.app";
 try {
   const res = await fetch(`${API_BASE}/api/shorten`, {
     method: "POST",
